@@ -18,9 +18,9 @@
 ### Execution
 * E-Voters  
 ```
-  1. The interface offers two options: register or login  .
+  1. The interface offers two options: register or login .
   1.1. Login: ask for nif and password. Checks if user is an e-voter.  -> Ask for the vote (2)
-  1.2. Regsiter: ask for nif and password to appear as an e-voter -> Go back to the main page (1)
+  1.2. Regsiter: ask for nif and password to appear as an e-voter. -> Go back to the main page (1)
   2. Select option and submit the vote. Check if user has already voted. -> Go back to the main page (1)
 ```
 * Electoral Board
@@ -29,4 +29,15 @@
   1.1. Mark that a voter has voted: input voter's nif -> Ask for another voter (1.1) or submit a vote (1.2)
   1.2. Submit vote: input vote's option -> Ask for a voter (1.1) or submit another vote (1.2)
 ```
+
 ### Interface
+* E-Voters
+  * As a web application:  JSF
+* Electoral Board
+  * Console application
+
+### Acceptance tests
+* Register e-voter
+* E-voter submits a vote
+* Electoral Board submit a list of votes
+* Electoral Board updates that a list of voters have voted
